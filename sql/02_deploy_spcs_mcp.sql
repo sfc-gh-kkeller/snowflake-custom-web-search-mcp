@@ -35,7 +35,7 @@ spec:
   endpoints:
     - name: mcp-endpoint
       port: 8080
-      public: false
+      public: true
 $$;
 
 -- Register the SPCS service endpoint as a Custom MCP Server
